@@ -26,6 +26,7 @@
   <script src="papers.js"></script>
   <script src="talks.js"></script>
   <script src="background.js"></script>
+  <script src="areas.js"></script>
 </head>
 
 <body>
@@ -35,48 +36,15 @@
     <section class="profile">
       <div class="profile-text">
         <h1>Yuxuan Li <span class="name-cn">李宇轩</span></h1>
+        <ul class="keywords" aria-label="Research areas">
+          <li><button type="button" class="expander area-trigger" aria-expanded="false" aria-controls="area-multi-agent" data-area="multi-agent">Multi-Agent Coordination</button></li>
+          <li><button type="button" class="expander area-trigger" aria-expanded="false" aria-controls="area-simulation" data-area="simulation">Social and User Simulation</button></li>
+          <li><button type="button" class="expander area-trigger" aria-expanded="false" aria-controls="area-personal-agent" data-area="personal-agent">Personal Agent</button></li>
+        </ul>
+        <div id="areaPanels" aria-live="polite"></div>
         <p class="research-intro">
-          AI agents are joining human society. <strong class="research-statement">I build better social agents</strong> by
-          <button type="button" class="research-trigger expander" aria-expanded="false" aria-controls="research-evaluate" data-research="evaluate">evaluating</button> and
-          <button type="button" class="research-trigger expander" aria-expanded="false" aria-controls="research-improve" data-research="improve">improving</button>
-          how they navigate our social world, and
-          <button type="button" class="research-trigger expander" aria-expanded="false" aria-controls="research-integrate" data-research="integrate">integrate</button>
-          them into <strong class="research-statement">social and user simulations</strong> that help people make better&nbsp;decisions.
+          I study AI agents that act on our behalf: how they fail us, how to improve them, and how to put thousands of them together to help us rehearse big&nbsp;decisions.
         </p>
-
-        <div class="research-details" aria-live="polite">
-          <section id="research-evaluate" class="research-panel panel" data-research-panel="evaluate" hidden>
-            <p class="research-lead"><span class="research-lead-term">Evaluate</span>I build benchmarks and evaluation methods that reveal where AI agents fall short in social settings: whether they cooperate and reason well together, hold implicit biases, and stay loyal to the people they serve.</p>
-            <ul class="research-projects">
-              <li><a href="https://openreview.net/forum?id=igHBKQaLLP" target="_blank" rel="noopener">HiddenBench</a><span class="project-venue">ICML 2026</span></li>
-              <li><a href="https://dl.acm.org/doi/full/10.1145/3715275.3732212" target="_blank" rel="noopener">Actions Speak Louder than Words</a><span class="project-venue">FAccT 2025</span></li>
-              <li><a href="https://aclanthology.org/2025.emnlp-main.267/" target="_blank" rel="noopener">Spontaneous Giving, Calculated Greed</a><span class="project-venue">EMNLP 2025</span></li>
-              <li><a href="https://www.microsoft.com/en-us/research/publication/caveat-towards-robust-computer-use-agents-in-incentive-misaligned-environments/" target="_blank" rel="noopener">CAVEAT</a><span class="project-venue">Preprint</span></li>
-              <li><a href="https://arxiv.org/abs/2610.23530" target="_blank" rel="noopener">EduWild</a><span class="project-venue">Preprint</span></li>
-            </ul>
-          </section>
-
-          <section id="research-improve" class="research-panel panel" data-research-panel="improve" hidden>
-            <p class="research-lead"><span class="research-lead-term">Improve</span>I develop agent harnesses and post-training methods that fix these failures, making agents more robust and more faithful to the people they serve.</p>
-            <ul class="research-projects">
-              <li><a href="https://www.microsoft.com/en-us/research/publication/caveat-towards-robust-computer-use-agents-in-incentive-misaligned-environments/" target="_blank" rel="noopener">CAVEAT-Harness + CAVEAT-27B</a><span class="project-venue">Preprint</span></li>
-              <li><span class="project-title">Self-Evolving Agent Teams</span><span class="project-venue">Ongoing</span></li>
-              <li><a href="https://arxiv.org/abs/2610.23530" target="_blank" rel="noopener">EduWild Harness</a><span class="project-venue">Preprint</span></li>
-            </ul>
-          </section>
-
-          <section id="research-integrate" class="research-panel panel" data-research-panel="integrate" hidden>
-            <p class="research-lead"><span class="research-lead-term">Integrate</span>I build social and user simulations with LLM agents, along with the methods and interfaces to validate, steer, and oversee them, so people can test decisions before making them in the real world.</p>
-            <ul class="research-projects">
-              <li><a href="https://arxiv.org/abs/2604.17615" target="_blank" rel="noopener">WhatIf: Interactive Large-Scale Agent Simulation</a><span class="project-venue">UIST 2026</span></li>
-              <li><a href="https://polisim.net/" target="_blank" rel="noopener">LLM Agent Simulations for Policy</a><span class="project-venue">PoliSim @ CHI 2026</span></li>
-              <li><a href="https://arxiv.org/abs/2509.21868" target="_blank" rel="noopener">Recursive Simulation Modeling</a><span class="project-venue">Preprint</span></li>
-              <li><a href="https://arxiv.org/abs/2610.24168" target="_blank" rel="noopener">Model Capacity Frontier</a><span class="project-venue">Preprint</span></li>
-              <li><a href="https://arxiv.org/abs/2602.18464" target="_blank" rel="noopener">SP-ABCBench</a><span class="project-venue">Preprint</span></li>
-              <li><span class="project-title">Scalable Human Oversight of Agent Collectives</span><span class="project-venue">Ongoing</span></li>
-            </ul>
-          </section>
-        </div>
 
         <p>
           I&rsquo;m a third-year PhD student in the <a href="https://hcii.cmu.edu/" target="_blank">Human-Computer Interaction Institute</a> at <a class="org-link" href="https://www.cmu.edu/" target="_blank"><img class="org-logo" src="materials/cmu_logo.svg" alt="" />Carnegie Mellon University</a>, where I&rsquo;m advised by <a href="https://www.shirado.net/" target="_blank">Hirokazu&nbsp;Shirado</a> and <a href="https://sauvikdas.com/" target="_blank">Sauvik&nbsp;Das</a>. Before CMU, I received my BS in Computer Science from <a class="org-link" href="https://www.tsinghua.edu.cn/en/" target="_blank"><img class="org-logo" src="materials/tsinghua_logo.png" alt="" />Tsinghua&nbsp;University</a> in&nbsp;2024. I&rsquo;ve spent time as a research intern at <a class="org-link" href="https://www.microsoft.com/en-us/research/lab/ai-frontiers/" target="_blank"><img class="org-logo org-logo-msr" src="materials/msr_logo.svg" alt="" />Microsoft Research AI Frontiers</a>, <a class="org-link" href="https://microsoft.ai/" target="_blank"><img class="org-logo org-logo-wordmark" src="materials/mai_wordmark.png" alt="" />Microsoft AI</a>, and <a class="org-link" href="https://www.berkeley.edu/" target="_blank"><img class="org-logo" src="materials/Berkeley_logo.svg" alt="" />UC Berkeley</a>. My first-author work has appeared at top <strong>AI and HCI</strong> venues, including ICML, EMNLP, UIST, and FAccT. It has been <strong>adopted by Anthropic, NVIDIA, and Microsoft</strong>, and <button type="button" id="mediaCoverageToggle" class="expander" aria-expanded="false" aria-controls="bioMediaCoverage">widely covered in the&nbsp;media</button>. I&rsquo;ve also enjoyed sharing my work through invited talks at places like CMU, Georgia&nbsp;Tech, Tsinghua, KAIST, HKU, and&nbsp;Microsoft.
@@ -148,13 +116,13 @@
         </div>
 
         <p class="announcement">
-          <span>I am joining <a class="org-link" href="https://deepmind.google/" target="_blank" rel="noopener"><img class="org-logo" src="materials/gdm_logo.png" alt="" />Google DeepMind</a> as&nbsp;a&nbsp;<strong>Student Researcher</strong> in summer&nbsp;2027!</span>
+          <span>I am joining <a class="org-link" href="https://deepmind.google/" target="_blank" rel="noopener"><img class="org-logo" src="materials/gdm_logo.png" alt="" />Google DeepMind</a> as&nbsp;a&nbsp;Student Researcher in summer&nbsp;2027!</span>
         </p>
       </div>
       <div class="profile-photo">
         <img src="images/avatar.jpg" alt="Yuxuan Li profile photo">
         <nav class="social-links">
-          <a href="materials/cv.pdf" target="_blank"><svg class="social-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 1.5H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V5L9.5 1.5z"/><polyline points="9.5,1.5 9.5,5 13,5"/><line x1="5.5" y1="8" x2="10.5" y2="8"/><line x1="5.5" y1="10.5" x2="10.5" y2="10.5"/></svg>Curriculum Vitae (CV)</a>
+          <a href="materials/CV_YuxuanLi.pdf" target="_blank"><svg class="social-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 1.5H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V5L9.5 1.5z"/><polyline points="9.5,1.5 9.5,5 13,5"/><line x1="5.5" y1="8" x2="10.5" y2="8"/><line x1="5.5" y1="10.5" x2="10.5" y2="10.5"/></svg>Curriculum Vitae (CV)</a>
           <a href="#" id="emailLink" data-email="yuxuanll@andrew.cmu.edu"><svg class="social-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="3.5" width="13" height="9" rx="1"/><polyline points="1.5,3.5 8,9 14.5,3.5"/></svg><span class="email-label">Email</span></a>
           <a href="https://scholar.google.com/citations?user=Z02PYwcAAAAJ&hl=en" target="_blank"><svg class="social-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6l7-4 7 4-7 4-7-4z"/><path d="M3.5 7.5v4c0 1.5 2 2.5 4.5 2.5s4.5-1 4.5-2.5v-4"/></svg>Google Scholar</a>
           <a href="https://www.linkedin.com/in/yuxuan-li-cmuhcii/" target="_blank"><svg class="social-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="1.5" width="13" height="13" rx="2"/><line x1="5.5" y1="7" x2="5.5" y2="11.5"/><line x1="5.5" y1="4.5" x2="5.5" y2="4.5" stroke-width="2"/><path d="M8.5 11.5V9c0-1.5 1-2 2-2s1.5.5 1.5 2v2.5"/><line x1="8.5" y1="7" x2="8.5" y2="11.5"/></svg>LinkedIn</a>
@@ -291,26 +259,6 @@
     }
 
     function bindEventHandlers() {
-      // Research focus disclosures
-      document.querySelectorAll('.research-trigger').forEach(trigger => {
-        trigger.addEventListener('click', () => {
-          const target = trigger.getAttribute('data-research');
-          const isOpen = trigger.getAttribute('aria-expanded') === 'true';
-
-          document.querySelectorAll('.research-trigger').forEach(button => {
-            button.setAttribute('aria-expanded', 'false');
-          });
-          document.querySelectorAll('.research-panel').forEach(panel => {
-            panel.hidden = true;
-          });
-
-          if (!isOpen) {
-            trigger.setAttribute('aria-expanded', 'true');
-            document.querySelector(`[data-research-panel="${target}"]`).hidden = false;
-          }
-        });
-      });
-
       // Email copy handler
       const emailLink = document.getElementById('emailLink');
       if (emailLink) {
@@ -513,8 +461,36 @@
       container.innerHTML = `<ol class="track">${items}</ol>`;
     }
 
+    function renderAreas() {
+      const container = document.getElementById('areaPanels');
+      const list = keys => `<ul class="area-list">${keys.map(key => {
+        const pub = areaPubs[key];
+        return `<li><a href="${pub.url}" target="_blank" rel="noopener">${pub.title}</a><span class="area-venue">${pub.venue}</span></li>`;
+      }).join('')}</ul>`;
+
+      container.innerHTML = areas.map(area => `
+        <section id="area-${area.id}" class="area-panel panel" hidden>
+          ${list(area.papers)}
+          ${area.workshops ? `<h2 class="area-sublabel">Organized workshops</h2>${list(area.workshops)}` : ''}
+        </section>`).join('');
+
+      // One area open at a time; clicking the open one closes it.
+      const triggers = document.querySelectorAll('.area-trigger');
+      triggers.forEach(trigger => {
+        trigger.addEventListener('click', () => {
+          const wasOpen = trigger.getAttribute('aria-expanded') === 'true';
+          triggers.forEach(t => t.setAttribute('aria-expanded', 'false'));
+          container.querySelectorAll('.area-panel').forEach(panel => { panel.hidden = true; });
+          if (!wasOpen) {
+            trigger.setAttribute('aria-expanded', 'true');
+            document.getElementById(`area-${trigger.getAttribute('data-area')}`).hidden = false;
+          }
+        });
+      });
+    }
+
     // Render everything on load
-    document.addEventListener('DOMContentLoaded', () => { renderPapers(); renderTalks(); renderBackground(); });
+    document.addEventListener('DOMContentLoaded', () => { renderAreas(); renderPapers(); renderTalks(); renderBackground(); });
   </script>
 </body>
 

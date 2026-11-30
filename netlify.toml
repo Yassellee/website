@@ -1,2 +1,8 @@
 [build]
   publish = "."
+
+# The CV was renamed; keep old links working.
+[[redirects]]
+  from = "/materials/cv.pdf"
+  to = "/materials/CV_YuxuanLi.pdf"
+  status = 301

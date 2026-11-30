@@ -143,9 +143,85 @@ button {
   font-size: 40px;
   font-weight: 500;
   letter-spacing: -0.02em;
-  margin: 0 0 16px 0;
+  margin: 0 0 4px 0;
   color: var(--ink);
   line-height: 1.3;
+}
+
+/* Research areas: three expandable keywords under the name, set like body
+   text. The separator trails each item, so a wrapped line never starts
+   with a dot. */
+.keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+  margin: 0 0 14px 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--text);
+}
+
+.keywords li {
+  white-space: nowrap;
+}
+
+.keywords li:not(:last-child)::after {
+  content: "·";
+  margin-left: 10px;
+  color: var(--faint);
+}
+
+/* Area panel: an index of papers between two hairlines, title on the left
+   and venue on the right. */
+.area-panel {
+  margin: 0 0 16px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.area-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.area-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 24px;
+  align-items: baseline;
+  padding: 8px 0;
+  border-top: 1px solid var(--rule-soft);
+  font-size: 14.5px;
+  line-height: 1.45;
+}
+
+.area-list li:first-child {
+  border-top: 0;
+}
+
+.area-list a {
+  font-weight: 500;
+}
+
+.area-venue {
+  font-size: 13px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.area-sublabel {
+  margin: 0;
+  padding: 10px 0 0;
+  border-top: 1px solid var(--rule);
+  font-family: var(--serif);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--muted);
 }
 
 .name-cn {
@@ -167,75 +243,6 @@ button {
 
 .research-intro {
   margin: 0 0 12px 0;
-}
-
-.research-statement,
-.research-statement .research-trigger {
-  font-weight: 600;
-  color: var(--ink);
-}
-
-.research-statement .research-trigger {
-  color: var(--accent);
-}
-
-.research-details {
-  margin: 0 0 14px 0;
-}
-
-/* Research panel: a one-line lead, then a two-column index of projects. */
-.research-panel {
-  padding: 12px 0 4px;
-  border-top: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
-}
-
-.profile-text .research-lead {
-  margin: 0 0 6px 0;
-  font-family: var(--font);
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--text-2);
-}
-
-.research-lead-term {
-  display: inline-block;
-  margin-right: 10px;
-  font-weight: 600;
-  color: var(--ink);
-}
-
-.research-projects {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: 32px;
-}
-
-.research-projects li {
-  display: flex;
-  flex-direction: column;
-  gap: 1px;
-  min-width: 0;
-  padding: 8px 0;
-  border-top: 1px solid var(--rule-soft);
-  font-size: 14px;
-  line-height: 1.4;
-}
-
-.research-projects li > :first-child {
-  font-weight: 500;
-}
-
-.project-title {
-  color: var(--ink);
-}
-
-.project-venue {
-  font-size: 13px;
-  color: var(--ink);
 }
 
 .profile-photo {
@@ -310,10 +317,6 @@ button {
 }
 
 .announcement a {
-  font-weight: 600;
-}
-
-.announcement strong {
   font-weight: 600;
 }
 
@@ -975,6 +978,15 @@ footer p {
     font-size: 33px;
   }
 
+  .keywords {
+    font-size: 15.5px;
+  }
+
+  .area-list li {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 1px;
+  }
+
   .profile-text p {
     font-size: 15.5px;
   }
@@ -1012,10 +1024,6 @@ footer p {
   .section-tab {
     font-size: 19px;
     padding-bottom: 8px;
-  }
-
-  .research-projects {
-    grid-template-columns: minmax(0, 1fr);
   }
 
   .coverage-row {
@@ -1166,7 +1174,6 @@ li,
 
 .paper-content h3,
 .talk-title,
-.track-org,
-.research-lead {
+.track-org {
   text-wrap: pretty;
 }
