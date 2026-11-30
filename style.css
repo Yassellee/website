@@ -155,7 +155,7 @@ button {
   display: flex;
   flex-wrap: wrap;
   gap: 0 10px;
-  margin: 0 0 14px 0;
+  margin: 0 0 7px 0;
   padding: 0;
   list-style: none;
   font-family: var(--serif);
@@ -177,7 +177,7 @@ button {
 /* Area panel: an index of papers between two hairlines, title on the left
    and venue on the right. */
 .area-panel {
-  margin: 0 0 16px 0;
+  margin: 14px 0 16px 0;
   border-top: 1px solid var(--rule);
   border-bottom: 1px solid var(--rule);
 }
@@ -980,6 +980,7 @@ footer p {
 
   .keywords {
     font-size: 15.5px;
+    margin-bottom: 6px;
   }
 
   .area-list li {
@@ -1114,6 +1115,10 @@ footer p {
 
   .profile-text h1 {
     font-size: 29px;
+  }
+
+  .keywords {
+    margin-bottom: 4.5px;
   }
 
   .name-cn {
