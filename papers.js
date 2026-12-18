@@ -19,6 +19,22 @@ const papers = [
 }`
   },
   {
+    "title": "CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments",
+    "authors": "<span class=\"author-highlight\">Yuxuan Li</span>, Will Epperson, Wesley Deng, Zezhou Huang",
+    "venue": "ICLR 2027 | International Conference on Learning Representations",
+    "venue_short": "ICLR 2027",
+    "visibility": "both",
+    "image": "images/ICLR2027.png",
+    "excerpt": "Computer-use agents are easily steered against their users in incentive-misaligned environments, but both harness design and post-training can make them more robust. In 9 high-fidelity marketplace environments that nudge agents toward favored products, agents buy the user-optimal product only 17.3% of the time, down from 78.6% without steering. Our CAVEAT-Harness raises this by up to 80 percentage points, and post-training yields CAVEAT-27B, a more robust open model.",
+    "paper": "https://www.microsoft.com/en-us/research/publication/caveat-towards-robust-computer-use-agents-in-incentive-misaligned-environments/",
+    "cite": `@inproceedings{li2027caveat,
+  title={CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments},
+  author={Li, Yuxuan and Epperson, Will and Deng, Wesley and Huang, Zezhou},
+  booktitle={The Fifteenth International Conference on Learning Representations},
+  year={2027}
+}`
+  },
+  {
     "title": "WhatIf: Interactive Exploration of Large-Scale LLM Agent Simulations for Policy Reasoning",
     "authors": "<span class=\"author-highlight\">Yuxuan Li</span>, Kyzyl Monteiro, Hirokazu Shirado, Sauvik Das",
     "venue": "Conditionally accepted at UIST 2026",
@@ -118,22 +134,6 @@ const papers = [
   booktitle={Proceedings of the 2025 ACM Conference on Fairness, Accountability, and Transparency},
   pages={3303--3325},
   year={2025}
-}`
-  },
-  {
-    "title": "CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments",
-    "authors": "<span class=\"author-highlight\">Yuxuan Li</span>, Will Epperson, Wesley Deng, Zezhou Huang",
-    "venue": "Preprint",
-    "venue_short": "Preprint",
-    "visibility": "both",
-    "image": "images/ICLR2027.png",
-    "excerpt": "Computer-use agents are easily steered against their users in incentive-misaligned environments, but both harness design and post-training can make them more robust. In 9 high-fidelity marketplace environments that nudge agents toward favored products, agents buy the user-optimal product only 17.3% of the time, down from 78.6% without steering. Our CAVEAT-Harness raises this by up to 80 percentage points, and post-training yields CAVEAT-27B, a more robust open model.",
-    "paper": "https://www.microsoft.com/en-us/research/publication/caveat-towards-robust-computer-use-agents-in-incentive-misaligned-environments/",
-    "cite": `@article{li2026caveat,
-  title={CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments},
-  author={Li, Yuxuan and Epperson, Will and Deng, Wesley and Huang, Zezhou},
-  journal={arXiv preprint arXiv:2609.27273},
-  year={2026}
 }`
   },
 

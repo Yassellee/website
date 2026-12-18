@@ -23,7 +23,7 @@ const areaPubs = {
   },
   caveat: {
     title: "CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments",
-    venue: "Preprint",
+    venue: "ICLR 2027",
     url: "https://www.microsoft.com/en-us/research/publication/caveat-towards-robust-computer-use-agents-in-incentive-misaligned-environments/"
   },
   policy: {
@@ -91,6 +91,6 @@ const areas = [
   },
   {
     id: "personal-agent",
-    papers: ["actions", "caveat", "atlas", "eduwild", "sayrea"]
+    papers: ["caveat", "actions", "atlas", "eduwild", "sayrea"]
   }
 ];
