@@ -1,24 +1,5 @@
 const papers = [
   {
-    "title": "Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs",
-    "authors": "<span class=\"author-highlight\">Yuxuan Li</span>, Aoi Naito, Hirokazu Shirado",
-    "venue": "ICML 2026",
-    "venue_short": "ICML 2026",
-    "visibility": "both",
-    "highlight": "Adopted by Anthropic, NVIDIA, and Microsoft",
-    "image": "images/2025-09-25-ICLR2026-submission-a.png",
-    "excerpt": "Multi-agent is everywhere today. But the core promise that many agents pool more information than one quietly breaks. Across 15 frontier LLMs, groups score 30% where a single agent with the same total info scores 81%. Scaling the group makes it worse.",
-    "paper": "https://icml.cc/virtual/2026/poster/62206",
-    "code": "https://github.com/Yassellee/HiddenBench_ICML",
-    "code_label": "HiddenBench",
-    "cite": `@inproceedings{li2026systematic,
-  title={Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs},
-  author={Li, Yuxuan and Naito, Aoi and Shirado, Hirokazu},
-  booktitle={Forty-third International Conference on Machine Learning},
-  year={2026}
-}`
-  },
-  {
     "title": "CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments",
     "authors": "<span class=\"author-highlight\">Yuxuan Li</span>, Will Epperson, Wesley Deng, Zezhou Huang",
     "venue": "ICLR 2027 | International Conference on Learning Representations",
@@ -44,6 +25,41 @@ const papers = [
     "image": "images/CHI2027.png",
     "excerpt": "You don't need to know what to model before you build a social simulation: building an incomplete one with the people who know the setting is how you find out.",
     "paper": "https://arxiv.org/abs/2612.30558"
+  },
+  {
+    "title": "Model Capacity Frontier: A Development Framework for LLM-Supported Social Simulation",
+    "authors": "Patrick Zhao*, <span class=\"author-highlight\">Yuxuan Li*</span>, Hirokazu Shirado",
+    "venue": "AAMAS 2027 Findings | International Conference on Autonomous Agents and Multiagent Systems",
+    "venue_short": "AAMAS 2027 Findings",
+    "visibility": "both",
+    "image": "images/ModelCapacityFrotnier.png",
+    "excerpt": "Is an LLM agent simulation actually better, or just luckily configured? Using video of two real university commencements with 12,000 attendees, we map the best real-world fit each simulation design can reach across all its configurations. This Model Capacity Frontier shows what adding LLM agents really gains and loses, and where to improve next.",
+    "paper": "https://arxiv.org/abs/2610.24168",
+    "cite": `@article{zhao2026model,
+  title={Model Capacity Frontier: A Development Framework for LLM-Supported Social Simulation},
+  author={Zhao, Patrick and Li, Yuxuan and Shirado, Hirokazu},
+  journal={arXiv preprint arXiv:2610.24168},
+  year={2026}
+}`
+  },
+  {
+    "title": "Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs",
+    "authors": "<span class=\"author-highlight\">Yuxuan Li</span>, Aoi Naito, Hirokazu Shirado",
+    "venue": "ICML 2026",
+    "venue_short": "ICML 2026",
+    "visibility": "both",
+    "highlight": "Adopted by Anthropic, NVIDIA, and Microsoft",
+    "image": "images/2025-09-25-ICLR2026-submission-a.png",
+    "excerpt": "Multi-agent is everywhere today. But the core promise that many agents pool more information than one quietly breaks. Across 15 frontier LLMs, groups score 30% where a single agent with the same total info scores 81%. Scaling the group makes it worse.",
+    "paper": "https://icml.cc/virtual/2026/poster/62206",
+    "code": "https://github.com/Yassellee/HiddenBench_ICML",
+    "code_label": "HiddenBench",
+    "cite": `@inproceedings{li2026systematic,
+  title={Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs},
+  author={Li, Yuxuan and Naito, Aoi and Shirado, Hirokazu},
+  booktitle={Forty-third International Conference on Machine Learning},
+  year={2026}
+}`
   },
   {
     "title": "WhatIf: Interactive Exploration of Large-Scale LLM Agent Simulations for Policy Reasoning",
@@ -148,22 +164,21 @@ const papers = [
 }`
   },
   {
-    "title": "Model Capacity Frontier: A Development Framework for LLM-Supported Social Simulation",
-    "authors": "Patrick Zhao*, <span class=\"author-highlight\">Yuxuan Li*</span>, Hirokazu Shirado",
-    "venue": "AAMAS 2027 Findings | International Conference on Autonomous Agents and Multiagent Systems",
-    "venue_short": "AAMAS 2027 Findings",
+    "title": "How Well Can LLM Agents Simulate End-User Security and Privacy Attitudes and Behaviors?",
+    "authors": "<span class=\"author-highlight\">Yuxuan Li*</span>, Leyang Li*, Hao-Ping (Hank) Lee, Sauvik Das",
+    "venue": "Preprint",
+    "venue_short": "Preprint",
     "visibility": "both",
-    "image": "images/ModelCapacityFrotnier.png",
-    "excerpt": "Is an LLM agent simulation actually better, or just luckily configured? Using video of two real university commencements with 12,000 attendees, we map the best real-world fit each simulation design can reach across all its configurations. This Model Capacity Frontier shows what adding LLM agents really gains and loses, and where to improve next.",
-    "paper": "https://arxiv.org/abs/2610.24168",
-    "cite": `@article{zhao2026model,
-  title={Model Capacity Frontier: A Development Framework for LLM-Supported Social Simulation},
-  author={Zhao, Patrick and Li, Yuxuan and Shirado, Hirokazu},
-  journal={arXiv preprint arXiv:2610.24168},
+    "image": "images/USENIX2026.png",
+    "excerpt": "LLM agents are only moderately reliable proxies for user security and privacy behavior, yet. Using a new benchmark grounded in human-subject studies, we find that simulations achieve limited alignment (\u224850\u201364/100), with no consistent gains from larger or more advanced models, and strong dependence on persona design and prompting\u2014especially theory-informed prompts, which improve behavioral realism but can distort stated attitudes.",
+    "paper": "https://arxiv.org/abs/2602.18464",
+    "cite": `@article{li2026well,
+  title={How Well Can LLM Agents Simulate End-User Security and Privacy Attitudes and Behaviors?},
+  author={Li, Yuxuan and Li, Leyang and Das, Sauvik and others},
+  journal={arXiv preprint arXiv:2602.18464},
   year={2026}
 }`
   },
-
   {
     "title": "What Makes LLM Agent Simulations Useful for Policy Practice? An Iterative Design Study in Emergency Preparedness",
     "authors": "<span class=\"author-highlight\">Yuxuan Li</span>, Sauvik Das, Hirokazu Shirado",
@@ -181,19 +196,19 @@ const papers = [
 }`
   },
   {
-    "title": "How Well Can LLM Agents Simulate End-User Security and Privacy Attitudes and Behaviors?",
-    "authors": "<span class=\"author-highlight\">Yuxuan Li*</span>, Leyang Li*, Hao-Ping (Hank) Lee, Sauvik Das",
-    "venue": "Preprint",
-    "venue_short": "Preprint",
-    "visibility": "both",
-    "image": "images/USENIX2026.png",
-    "excerpt": "LLM agents are only moderately reliable proxies for user security and privacy behavior, yet. Using a new benchmark grounded in human-subject studies, we find that simulations achieve limited alignment (\u224850\u201364/100), with no consistent gains from larger or more advanced models, and strong dependence on persona design and prompting\u2014especially theory-informed prompts, which improve behavioral realism but can distort stated attitudes.",
-    "paper": "https://arxiv.org/abs/2602.18464",
-    "cite": `@article{li2026well,
-  title={How Well Can LLM Agents Simulate End-User Security and Privacy Attitudes and Behaviors?},
-  author={Li, Yuxuan and Li, Leyang and Das, Sauvik and others},
-  journal={arXiv preprint arXiv:2602.18464},
-  year={2026}
+    "title": "Say Your Reason: Extract Contextual Rules In Situ for Context-aware Service Recommendation",
+    "authors": "<span class=\"author-highlight\">Yuxuan Li</span>, Jiahui Li, Lihang Pan, Chun Yu, Yuanchun Shi",
+    "venue": "arXiv 2024",
+    "venue_short": "arXiv 2024",
+    "visibility": "all",
+    "image": "images/2024-08-26-SayRea.png",
+    "excerpt": "We make it easy to control service recommendations on users' mobile phones in situ. We introduce SayRea, an interactive system that helps extract contextual rules for personalized, context-aware service recommendations in mobile scenarios using LLMs.",
+    "paper": "https://arxiv.org/abs/2408.13977",
+    "cite": `@article{li2024say,
+  title={Say Your Reason: Extract Contextual Rules In Situ for Context-aware Service Recommendation},
+  author={Li, Yuxuan and Li, Jiahui and Pan, Lihang and Yu, Chun and Shi, Yuanchun},
+  journal={arXiv preprint arXiv:2408.13977},
+  year={2024}
 }`
   },
   {
@@ -209,22 +224,6 @@ const papers = [
   title={A human-computer collaborative tool for training a single large language model agent into a network through few examples},
   author={Pan, Lihang and Li, Yuxuan and Yu, Chun and Shi, Yuanchun},
   journal={arXiv preprint arXiv:2404.15974},
-  year={2024}
-}`
-  },
-  {
-    "title": "Say Your Reason: Extract Contextual Rules In Situ for Context-aware Service Recommendation",
-    "authors": "<span class=\"author-highlight\">Yuxuan Li</span>, Jiahui Li, Lihang Pan, Chun Yu, Yuanchun Shi",
-    "venue": "arXiv 2024",
-    "venue_short": "arXiv 2024",
-    "visibility": "all",
-    "image": "images/2024-08-26-SayRea.png",
-    "excerpt": "We make it easy to control service recommendations on users' mobile phones in situ. We introduce SayRea, an interactive system that helps extract contextual rules for personalized, context-aware service recommendations in mobile scenarios using LLMs.",
-    "paper": "https://arxiv.org/abs/2408.13977",
-    "cite": `@article{li2024say,
-  title={Say Your Reason: Extract Contextual Rules In Situ for Context-aware Service Recommendation},
-  author={Li, Yuxuan and Li, Jiahui and Pan, Lihang and Yu, Chun and Shi, Yuanchun},
-  journal={arXiv preprint arXiv:2408.13977},
   year={2024}
 }`
   }
