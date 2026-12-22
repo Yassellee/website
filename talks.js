@@ -1,5 +1,13 @@
 const talks = [
   {
+    title: "AI Agents on Our Behalf: Failures, Fixes, and Societies of Agents",
+    venues: [
+      { date: "Dec 2026", institution: "Tsinghua University", department: "Institute for Network Sciences and Cyberspace", logo: "materials/tsinghua_logo.png" },
+      { date: "Dec 2026", institution: "Tsinghua University", department: "Department of Psychological and Cognitive Sciences", logo: "materials/tsinghua_logo.png" },
+      { date: "Dec 2026", institution: "Nankai University", department: "College of Software", logo: "materials/Nankai_University_logo.svg" }
+    ]
+  },
+  {
     title: "CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments",
     venues: [
       { date: "Jul 2026", institution: "Microsoft Research", department: "FATE Group and STAC Group", logo: "materials/msr_logo.svg" }

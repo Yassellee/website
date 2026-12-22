@@ -26,6 +26,11 @@ const areaPubs = {
     venue: "ICLR 2027",
     url: "https://www.microsoft.com/en-us/research/publication/caveat-towards-robust-computer-use-agents-in-incentive-misaligned-environments/"
   },
+  wicked: {
+    title: "When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems",
+    venue: "CHI 2027",
+    url: "https://arxiv.org/abs/2612.30558"
+  },
   policy: {
     title: "What Makes LLM Agent Simulations Useful for Policy Practice? An Iterative Design Study in Emergency Preparedness",
     venue: "Preprint",
@@ -38,7 +43,7 @@ const areaPubs = {
   },
   frontier: {
     title: "Model Capacity Frontier: A Development Framework for LLM-Supported Social Simulation",
-    venue: "Preprint",
+    venue: "AAMAS 2027 Findings",
     url: "https://arxiv.org/abs/2610.24168"
   },
   atlas: {
@@ -86,7 +91,7 @@ const areas = [
   },
   {
     id: "simulation",
-    papers: ["whatif", "actions", "policy", "spabc", "frontier", "atlas", "reflectsim"],
+    papers: ["wicked", "whatif", "actions", "frontier", "policy", "spabc", "atlas", "reflectsim"],
     workshops: ["polisim27", "polisim26"]
   },
   {

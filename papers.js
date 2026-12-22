@@ -36,6 +36,16 @@ const papers = [
 }`
   },
   {
+    "title": "When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems",
+    "authors": "<span class=\"author-highlight\">Yuxuan Li</span>, Kyzyl Monteiro, Sauvik Das, Hirokazu Shirado",
+    "venue": "CHI 2027 | ACM Conference on Human Factors in Computing Systems",
+    "venue_short": "CHI 2027",
+    "visibility": "both",
+    "image": "images/CHI2027.png",
+    "excerpt": "You don't need to know what to model before you build a social simulation: building an incomplete one with the people who know the setting is how you find out.",
+    "paper": "https://arxiv.org/abs/2612.30558"
+  },
+  {
     "title": "WhatIf: Interactive Exploration of Large-Scale LLM Agent Simulations for Policy Reasoning",
     "authors": "<span class=\"author-highlight\">Yuxuan Li</span>, Kyzyl Monteiro, Hirokazu Shirado, Sauvik Das",
     "venue": "Conditionally accepted at UIST 2026",
@@ -137,6 +147,22 @@ const papers = [
   year={2025}
 }`
   },
+  {
+    "title": "Model Capacity Frontier: A Development Framework for LLM-Supported Social Simulation",
+    "authors": "Patrick Zhao*, <span class=\"author-highlight\">Yuxuan Li*</span>, Hirokazu Shirado",
+    "venue": "AAMAS 2027 Findings | International Conference on Autonomous Agents and Multiagent Systems",
+    "venue_short": "AAMAS 2027 Findings",
+    "visibility": "both",
+    "image": "images/ModelCapacityFrotnier.png",
+    "excerpt": "Is an LLM agent simulation actually better, or just luckily configured? Using video of two real university commencements with 12,000 attendees, we map the best real-world fit each simulation design can reach across all its configurations. This Model Capacity Frontier shows what adding LLM agents really gains and loses, and where to improve next.",
+    "paper": "https://arxiv.org/abs/2610.24168",
+    "cite": `@article{zhao2026model,
+  title={Model Capacity Frontier: A Development Framework for LLM-Supported Social Simulation},
+  author={Zhao, Patrick and Li, Yuxuan and Shirado, Hirokazu},
+  journal={arXiv preprint arXiv:2610.24168},
+  year={2026}
+}`
+  },
 
   {
     "title": "What Makes LLM Agent Simulations Useful for Policy Practice? An Iterative Design Study in Emergency Preparedness",
@@ -167,22 +193,6 @@ const papers = [
   title={How Well Can LLM Agents Simulate End-User Security and Privacy Attitudes and Behaviors?},
   author={Li, Yuxuan and Li, Leyang and Das, Sauvik and others},
   journal={arXiv preprint arXiv:2602.18464},
-  year={2026}
-}`
-  },
-  {
-    "title": "Model Capacity Frontier: A Development Framework for LLM-Supported Social Simulation",
-    "authors": "Patrick Zhao*, <span class=\"author-highlight\">Yuxuan Li*</span>, Hirokazu Shirado",
-    "venue": "Preprint",
-    "venue_short": "Preprint",
-    "visibility": "both",
-    "image": "images/ModelCapacityFrotnier.png",
-    "excerpt": "Is an LLM agent simulation actually better, or just luckily configured? Using video of two real university commencements with 12,000 attendees, we map the best real-world fit each simulation design can reach across all its configurations. This Model Capacity Frontier shows what adding LLM agents really gains and loses, and where to improve next.",
-    "paper": "https://arxiv.org/abs/2610.24168",
-    "cite": `@article{zhao2026model,
-  title={Model Capacity Frontier: A Development Framework for LLM-Supported Social Simulation},
-  author={Zhao, Patrick and Li, Yuxuan and Shirado, Hirokazu},
-  journal={arXiv preprint arXiv:2610.24168},
   year={2026}
 }`
   },
