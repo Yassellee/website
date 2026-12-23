@@ -196,6 +196,22 @@ const papers = [
 }`
   },
   {
+    "title": "A Crowd-Audited Atlas of Implicit Bias in LLM-Powered Agents",
+    "authors": "Jason Alexander*, <span class=\"author-highlight\">Yuxuan Li*</span>, Michael Licamele, Wesley Hanwen Deng, Sauvik Das",
+    "venue": "Preprint",
+    "venue_short": "Preprint",
+    "visibility": "both",
+    "image": "images/FAccT2027.png",
+    "excerpt": "Implicit bias in LLM agents reaches well into everyday decisions. We map 506 day-to-day scenarios where agents show significant implicit bias, then ask 500 people which ones most deserve review. They prioritize scenarios that are broadly relevant, high stakes, or unanimous within a group, and are less swayed by how large the disparity is.",
+    "paper": "https://arxiv.org/abs/2611.21376",
+    "cite": `@article{alexander2026crowd,
+  title={A Crowd-Audited Atlas of Implicit Bias in LLM-Powered Agents},
+  author={Alexander, Jason and Li, Yuxuan and Licamele, Michael and Deng, Wesley Hanwen and Das, Sauvik},
+  journal={arXiv preprint arXiv:2611.21376},
+  year={2026}
+}`
+  },
+  {
     "title": "Say Your Reason: Extract Contextual Rules In Situ for Context-aware Service Recommendation",
     "authors": "<span class=\"author-highlight\">Yuxuan Li</span>, Jiahui Li, Lihang Pan, Chun Yu, Yuanchun Shi",
     "venue": "arXiv 2024",
