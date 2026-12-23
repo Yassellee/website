@@ -556,6 +556,12 @@ button {
   font-weight: 700;
 }
 
+.equal-note {
+  font-size: 0.88em;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
 /* Links row: external links, a thin divider, then in-place expanders. */
 .paper-links {
   display: flex;

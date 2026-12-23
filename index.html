@@ -245,7 +245,7 @@
                 ${post.highlight ? `<span class="paper-honours">${post.highlight.split('｜').map(h => `<span class="paper-honour">${h.trim()}</span>`).join('')}</span>` : ''}
               </div>
               <h3>${post.title}</h3>
-              <p class="paper-authors">${authorsHtml}</p>
+              <p class="paper-authors">${hasEqualContrib ? authorsHtml.replace(/ (?=[^ ]*$)/, '&nbsp;') : authorsHtml}${hasEqualContrib ? ' <span class="equal-note">(<sup>*</sup>equal&nbsp;contribution)</span>' : ''}</p>
               <div class="paper-links">${linksHtml}</div>
             </div>
           </div>
