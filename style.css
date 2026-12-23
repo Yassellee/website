@@ -550,6 +550,12 @@ button {
   font-weight: 600;
 }
 
+/* The equal-contribution mark on my name matches the name, not the muted marks. */
+.paper-authors .author-highlight sup {
+  color: inherit;
+  font-weight: 700;
+}
+
 /* Links row: external links, a thin divider, then in-place expanders. */
 .paper-links {
   display: flex;
